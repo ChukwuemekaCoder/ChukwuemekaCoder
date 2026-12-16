@@ -5,8 +5,8 @@
 
 </h1>
 
-Electrical engineering and computer science major at Oral Roberts University ('29), building at the intersection of machine learning and physical AI. Currently researching how academic language has changed pre- and post-LLM to model student learning, and exploring chip design.
-Looking for 2027 summer internships in AI/ML, software engineering, and hardware. 
+-- Electrical engineering and computer science major at Oral Roberts University, building at the intersection of machine learning and physical AI. 
+-- Looking for 2027 summer internships in AI/ML, software engineering, and hardware. 
 
 <div align="center">
 
