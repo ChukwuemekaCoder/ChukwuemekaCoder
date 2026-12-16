@@ -5,7 +5,6 @@
 
 </h1>
 
-Electrical engineering and computer science major at Oral Roberts University, building at the intersection of machine learning and physical AI.
 
 <div align="center">
 
