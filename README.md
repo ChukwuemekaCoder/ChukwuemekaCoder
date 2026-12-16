@@ -5,8 +5,7 @@
 
 </h1>
 
--- Electrical engineering and computer science major at Oral Roberts University, building at the intersection of machine learning and physical AI. 
--- Looking for 2027 summer internships in AI/ML, software engineering, and hardware. 
+Electrical engineering and computer science major at Oral Roberts University, building at the intersection of machine learning and physical AI.
 
 <div align="center">
 
